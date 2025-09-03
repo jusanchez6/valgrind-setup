@@ -10,15 +10,15 @@ echo "Instalando herramientas y paquetes necesarios..."
 sudo apt-get install -y build-essential
 sudo apt-get install -y valgrind
 sudo apt-get install -y kcachegrind
-sudo apt-get install -y dbus-x11
+# sudo apt-get install -y dbus-x11
 sudo apt-get install -y massif-visualizer
 
 
-echo "Iniciando servicio dbus..."
-sudo service dbus start
+#echo "Iniciando servicio dbus..."
+#sudo service dbus start
 
-echo "Configurando dbus..."
-eval $(dbus-launch)
+#echo "Configurando dbus..."
+#eval $(dbus-launch)
 
 # --- Compilar memoryleak.c ---
 if [ -f "memoryleak.c" ]; then
